@@ -1,5 +1,3 @@
-<img src="https://sahirvhora.github.io/daily-news-bot/preview.svg" width="0" height="0" alt="" style="display:none">
-
 # Daily News Bot
 
 Multi-source news digest delivered to Telegram via GitHub Actions. Covers UK news, India news, AI/ML, SAP/SuccessFactors, GitHub trending, global top stories, and precious metals prices.
@@ -48,6 +46,6 @@ python3 metal_alert.py
 
 ## Automation
 
-Runs on GitHub Actions schedule. See `.github/workflows/` for cron configuration (8 workflows share a common `_run-digest.yml` reusable workflow).
+GitHub Actions runs the scheduled digests. See `.github/workflows/digests.yml` for the schedule and `_run-digest.yml` for the shared job.
 
-This repo feeds into the [daily-research-digest](https://github.com/SahirVhora/daily-research-digest) merger for consolidated daily briefings.
+This repository supersedes [daily-research-digest](https://github.com/SahirVhora/daily-research-digest).
